@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family Sync Hub – Datenschutzerklärung / Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; --ink: #172e2d; --muted: #4b6463; --accent: #00695c; --line: #dce5e2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #f5f8f7; font: 16px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 860px; padding: 48px 56px 64px; margin: 32px auto; background: white; border: 1px solid var(--line); border-radius: 12px; }
+    .app { color: var(--accent); font-weight: 700; font-size: 15px; }
+    h1 { font-size: 32px; line-height: 1.18; margin: 8px 0 12px; }
+    h2 { font-size: 21px; line-height: 1.35; margin: 28px 0 8px; }
+    p, ul { margin: 0 0 12px; }
+    ul { padding-left: 24px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    .summary { border-left: 4px solid var(--accent); background: #edf7f4; padding: 14px 18px; margin: 22px 0; }
+    .summary p { margin: 0; }
+    #en { border-top: 1px solid var(--line); padding-top: 44px; margin-top: 44px; }
+    @media (max-width: 600px) { main { padding: 28px 22px 40px; margin: 0; border: none; border-radius: 0; } h1 { font-size: 28px; } }
+  </style>
+</head>
+<body>
+<main id="top">
+  <header>
+    <div class="app">Family Sync Hub</div>
+    <h1>Datenschutzerklärung</h1>
+    <p class="muted">Stand: 28. Dezember 2026 · Android-App Version 0.3.8, Build 14</p>
+    <p><a href="#en" lang="en">English privacy policy</a></p>
+  </header>
+  <div class="summary"><p>Family Sync Hub synchronisiert Daten zwischen autorisierten Geräten im lokalen Netzwerk. Der Entwickler betreibt keinen zentralen Synchronisationsdienst und erhält keine Kopien der synchronisierten Nutzerdaten.</p></div>
+
+  <h2>1. Anbieter und Datenschutzkontakt</h2>
+  <p>Harald Neier (Harnei), Österreich<br>E-Mail: <a href="mailto:harald.neier@gmail.com">harald.neier@gmail.com</a></p>
+  <p>Diese Erklärung betrifft die Android-App Family Sync Hub (Paketname: at.familysynchub.family_sync_hub). Sie betrifft nicht die eigenständige Datenverarbeitung anderer Apps, die mit dem Hub verbunden werden.</p>
+
+  <h2>2. Welche Daten verarbeitet die App?</h2>
+  <p>Family Sync Hub benötigt kein Online-Konto und keine Anmeldung mit E-Mail-Adresse oder Passwort. Für die vom Nutzer gewählte lokale Synchronisation verarbeitet der Hub insbesondere:</p>
+  <ul>
+    <li>Geräte- und Hub-Kennungen (zufällig erzeugte IDs), App-Kennungen, frei gewählte Gerätenamen, Kopplungsinformationen, Zugriffstokens bzw. deren Prüfsummen und Berechtigungen.</li>
+    <li>Inhalte, die autorisierte Client-Apps an den Hub übermitteln, etwa Vokabeln, Lernfortschritte, Namen, Rezepte und Einkaufslisten. Welche Nutzdaten tatsächlich anfallen, richtet sich nach den verbundenen Apps und deren Verwendung. Auch personenbezogene Inhalte von Familienmitgliedern können dazugehören.</li>
+    <li>Für die Synchronisation notwendige technische Metadaten wie Datensatzkennungen, Revisionen, Zeitstempel, Änderungsinformationen und die Kennung der schreibenden Installation.</li>
+    <li>Lokale Netzwerkdaten, beispielsweise lokale IP-Adresse, Port und Diensterkennung, sowie technische Status- und Diagnosedaten wie Betriebszeit, Anfragezähler und Ereignisse.</li>
+  </ul>
+  <p>Die App ermittelt keine geografische Position, liest keine Werbe-ID aus und enthält keine integrierten Werbe- oder Analyse-SDKs. Die genannten Nutzdaten sind nicht auf bestimmte Inhaltsarten technisch begrenzt; der Hub verarbeitet die von freigegebenen Client-Apps gelieferten Datensätze.</p>
+
+  <h2>3. Zweck und Empfänger</h2>
+  <p>Die Daten dienen der vom Nutzer gewünschten Synchronisation, der Authentifizierung gekoppelter Installationen, der Verwaltung von Freigaben, der Konfliktbehandlung und der technischen Statusanzeige. Nutzdaten werden auf dem Hub-Gerät gespeichert und über das lokale Netzwerk an berechtigte Client-Apps übertragen. Der Hub-Betreiber entscheidet, welche Installationen gekoppelt werden und welche Berechtigungen sie erhalten.</p>
+  <p>Technische Angaben zur Erreichbarkeit und zum Betriebsstatus des Dienstes können im lokalen Netzwerk abgefragt werden. Der Zugriff auf gespeicherte synchronisierte Inhalte ist dagegen an eine gültige Kopplung und die entsprechenden Berechtigungen gebunden. Es findet keine vom Entwickler betriebene Cloud-Synchronisation statt. Die App sendet synchronisierte Inhalte weder an den Entwickler noch an Werbe- oder Analyseanbieter. Der Entwickler hat keinen Fernzugriff auf den Hub.</p>
+
+  <h2>4. Sicherheit</h2>
+  <p>Für die Übertragung von Nutzdaten zwischen verbundenen Geräten verwendet die App HTTPS/TLS. Kompatible Family-Sync-Clients prüfen das Zertifikat anhand seines Fingerabdrucks (Zertifikat-Pinning). Die Kopplung erfolgt mit einem einmalig verwendbaren, zeitlich begrenzten Kopplungscode. Zugriffstokens und serverseitige Berechtigungen schützen nachfolgende Datenzugriffe. Der TLS-Schlüssel des Hubs wird im Android Keystore verwaltet.</p>
+  <p>Die gespeicherten Nutzdaten befinden sich in einer lokalen SQLite-Datenbank im geschützten App-Speicher. Eine zusätzliche, anwendungseigene Verschlüsselung der gesamten Datenbank wird nicht zugesichert. Die Play-Release-Version schließt App-Daten von der automatischen Android-Sicherung und Geräteübertragung aus. Nutzer sollten den Hub und die Client-Geräte durch die Gerätesperre schützen und Kopplungscodes nur vertrauenswürdigen Personen zeigen.</p>
+
+  <h2>5. Aufbewahrung, Widerruf und Löschung</h2>
+  <p>Hub-Daten und Kopplungen bleiben auf dem Gerät gespeichert, solange sie für die lokale Nutzung vorhanden sind. Es gibt keine automatische Löschung nach 90 Tagen. Änderungs- und Synchronisationsinformationen können auch nach einer Löschmarkierung eines Datensatzes gespeichert bleiben.</p>
+  <p>Der Hub-Betreiber kann eine Kopplung im Hub entfernen oder den Zugriff einschränken. Das entzieht zukünftigen Zugriff, löscht aber nicht automatisch bereits gespeicherte Datensätze oder Kopien auf anderen Geräten. Zum vollständigen Zurücksetzen des Hubs können Nutzer in den Android-Einstellungen unter Apps → Family Sync Hub → Speicher die App-Daten löschen oder die App deinstallieren. Dadurch werden die lokal gespeicherten Hub-Daten und Kopplungen entfernt; für eine weitere Nutzung ist eine erneute Einrichtung und Kopplung notwendig. Datenkopien in verbundenen Apps müssen gegebenenfalls separat auf den jeweiligen Geräten gelöscht werden.</p>
+  <p>Da der Entwickler diese Daten nicht erhält und keinen Fernzugriff hat, kann er lokale Hub-Daten nicht aus der Ferne löschen.</p>
+
+  <h2>6. Demo-Modus</h2>
+  <p>Der Demo-Modus verwendet künstliche Beispieldaten, zwei integrierte Test-Clients, eine separate HTTPS-Verbindung auf dem Gerät und eine Datenbank im Arbeitsspeicher. Er benötigt weder WLAN noch ein Online-Konto oder ein zweites Gerät. Demo-Daten und Demo-Kopplungen werden beim Beenden verworfen. Ein separater technischer TLS-Schlüssel wird ebenfalls entfernt; nach einem erzwungenen Prozessabbruch kann er bis zum nächsten Demo-Start verbleiben. Der Demo-Modus greift nicht auf produktive Hub-Daten oder Kopplungen zu.</p>
+
+  <h2>7. Kontaktanfragen und Rechte</h2>
+  <p>Wenn Nutzer den Entwickler per E-Mail kontaktieren, werden die dabei freiwillig mitgeteilten Kontaktdaten und Nachrichten zur Bearbeitung der Anfrage verarbeitet. Der E-Mail-Dienst wird hierfür als Kommunikationsweg genutzt. Je nach Anfrage beruht die Verarbeitung auf vorvertraglichen bzw. vertraglichen Maßnahmen (Art. 6 Abs. 1 lit. b DSGVO) oder dem berechtigten Interesse an der Beantwortung von Anfragen (Art. 6 Abs. 1 lit. f DSGVO). Die Nachrichten werden nur so lange aufbewahrt, wie dies für die Bearbeitung, nachvollziehbare Beantwortung oder die Erfüllung rechtlicher Pflichten notwendig ist.</p>
+  <p>Soweit die DSGVO anwendbar ist, können betroffene Personen insbesondere Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch nach Maßgabe der gesetzlichen Voraussetzungen verlangen. Wenden Sie sich dafür an die oben angegebene Kontaktadresse. Sie haben auch das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren, in Österreich beispielsweise bei der <a href="https://dsb.gv.at/">Datenschutzbehörde</a>. Für lokal gespeicherte Hub-Daten ohne Zugriff des Entwicklers sind die unter Punkt 5 beschriebenen Möglichkeiten zu beachten.</p>
+
+  <h2>8. Veröffentlichung dieser Webseite und Google Play</h2>
+  <p>Diese Datenschutzerklärung wird über GitHub Pages veröffentlicht. Beim Aufruf einer solchen Seite protokolliert GitHub unter anderem die IP-Adresse für Sicherheitszwecke. Informationen über die Verarbeitung durch GitHub finden Sie in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Diese Webseite selbst bindet keine Analyse- oder Werbeskripte ein.</p>
+  <p>Der Download und die Aktualisierung über Google Play erfolgen über den Dienst von Google. Die Datenverarbeitung durch Google richtet sich nach dessen <a href="https://policies.google.com/privacy">Datenschutzerklärung</a>. Sie ist von der lokalen Datenverarbeitung im Hub zu unterscheiden.</p>
+
+  <section id="en" lang="en">
+    <div class="app">Family Sync Hub</div>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated: December 28, 2026 · Android app version 0.3.8, build 14</p>
+    <p><a href="#top" lang="de">Deutsch</a></p>
+    <div class="summary"><p>Family Sync Hub synchronizes data between authorized devices on a local network. The developer does not operate a central synchronization service and does not receive copies of the synchronized user data.</p></div>
+
+    <h2>1. Developer and privacy contact</h2>
+    <p>Harald Neier (Harnei), Austria<br>Email: <a href="mailto:harald.neier@gmail.com">harald.neier@gmail.com</a></p>
+    <p>This policy concerns the Family Sync Hub Android app (package: at.familysynchub.family_sync_hub). It does not cover independent data processing by companion apps.</p>
+
+    <h2>2. Data processed by the app</h2>
+    <p>No online account or email/password sign-in is required. The hub processes data for the local synchronization chosen by the user, including:</p>
+    <ul>
+      <li>Randomly generated device and hub identifiers, app identifiers, user-chosen device names, pairing details, authentication tokens or their hashes, and permissions.</li>
+      <li>Records provided by authorized companion apps, such as vocabulary, learning progress, names, recipes and shopping lists. The actual content depends on the connected apps and their use. It may include personal information about family members.</li>
+      <li>Synchronization metadata, including record identifiers, revisions, timestamps, change information and the identifier of the writing installation.</li>
+      <li>Local network information such as local IP address, port and service discovery, as well as technical status and diagnostic information including uptime, request counts and events.</li>
+    </ul>
+    <p>The app does not determine geographic location, read advertising IDs, or include advertising or analytics SDKs. The user data listed above is not a technical restriction on content types: the hub handles the records supplied by authorized companion apps.</p>
+
+    <h2>3. Purposes and recipients</h2>
+    <p>Data is processed to provide user-requested synchronization, authenticate paired installations, manage permissions, handle conflicts and display technical status. User data is stored on the hub device and transferred on the local network to authorized companion apps. The hub operator controls pairing and permissions.</p>
+    <p>Technical availability and operating status can be queried on the local network. Access to stored synchronized content requires valid pairing and the corresponding permissions. There is no developer-operated cloud synchronization. The app does not send synchronized content to the developer or advertising or analytics companies. The developer has no remote access to the hub.</p>
+
+    <h2>4. Security</h2>
+    <p>User data transfers between connected devices use HTTPS/TLS. Compatible Family Sync clients check the certificate fingerprint (certificate pinning). Pairing uses a single-use, time-limited code. Access tokens and server-side permissions protect subsequent data access. The hub TLS key is managed in Android Keystore.</p>
+    <p>User data is stored in a local SQLite database in protected app storage. Additional application-level encryption of the entire database is not claimed. The Play release excludes app data from Android automatic backup and device transfer. Users should protect devices with their screen lock and show pairing codes only to trusted people.</p>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Hub data and pairings remain stored on the device while retained for local use. There is no automatic 90-day deletion. Synchronization and change information may remain after a record is marked deleted.</p>
+    <p>The hub operator can remove a pairing or restrict permissions. This prevents future access but does not automatically erase existing records or copies on other devices. To fully reset the hub, use Android Settings → Apps → Family Sync Hub → Storage to clear app data, or uninstall the app. Locally stored hub data and pairings are then removed, and setup and pairing are required again. Copies in companion apps may need to be deleted separately on their respective devices.</p>
+    <p>The developer cannot remotely delete local hub data because the developer does not receive it and has no remote access.</p>
+
+    <h2>6. Demo mode</h2>
+    <p>The demo uses synthetic sample data, two built-in test clients, a separate on-device HTTPS connection and an in-memory database. It needs no Wi-Fi, online account or second device. Demo data and pairings are discarded on exit. A separate technical TLS key is also removed; after forced process termination it may remain until the next demo start. The demo does not access production hub data or pairings.</p>
+
+    <h2>7. Contact inquiries and rights</h2>
+    <p>When users email the developer, voluntarily supplied contact details and messages are processed to respond to the inquiry, using email as the communication channel. Depending on the inquiry, the legal basis is pre-contractual or contractual measures (Article 6(1)(b) GDPR) or the legitimate interest in responding to inquiries (Article 6(1)(f) GDPR). Messages are retained only as long as needed for handling and documenting the response or complying with legal obligations.</p>
+    <p>Where the GDPR applies, individuals have rights of access, rectification, erasure, restriction, portability and objection subject to statutory conditions. Contact the email address above to exercise these rights. Individuals also have the right to complain to a data protection supervisory authority, including the <a href="https://dsb.gv.at/">Austrian Data Protection Authority</a>. For local hub data to which the developer has no access, see the options in section 5.</p>
+
+    <h2>8. Website hosting and Google Play</h2>
+    <p>This policy is hosted on GitHub Pages. When visiting such a page, GitHub logs the visitor's IP address for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for information about GitHub's processing. This page does not include advertising or analytics scripts.</p>
+    <p>Google Play handles app downloads and updates. Processing by Google is governed by <a href="https://policies.google.com/privacy">Google's privacy policy</a> and is separate from the hub's local data processing.</p>
+  </section>
+</main>
+</body>
+</html>
